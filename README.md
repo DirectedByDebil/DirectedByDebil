@@ -1,4 +1,4 @@
-# Привет, я Иван 👋
+# Привет, я Арсений 👋
 
 **Backend-разработчик** · Python · Go · немного фронтенда
 
@@ -18,11 +18,11 @@
 
 ### 📊 Статистика GitHub
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ВАШ_НИК&show_icons=true&theme=default&hide_title=false)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=DirectedByDebil&show_icons=true&theme=default&hide_title=false)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ВАШ_НИК&layout=compact)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DirectedByDebil&layout=compact)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=ВАШ_НИК)
+![GitHub Streak](https://streak-stats.demolab.com/?user=DirectedByDebil)
 
 ---
 
@@ -36,6 +36,5 @@
 
 ### 📫 Связаться со мной
 
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/ВАШ_ТЕЛЕГРАМ)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:you@example.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/ВАШ_ПРОФИЛЬ)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/@CaptainArsenius)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:chromov-arsenij@mail.ru)
